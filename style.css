@@ -1,0 +1,167 @@
+* {
+
+  margin: 0;
+
+  padding: 0;
+
+  box-sizing: border-box;
+
+  font-family: Arial, sans-serif;
+
+}
+
+body {
+
+  background: #f5f5f5;
+
+  color: #333;
+
+  line-height: 1.6;
+
+  text-align: center;
+
+}
+
+section {
+
+  padding: 40px 20px;
+
+  margin-bottom: 20px;
+
+  background: #fff;
+
+  border-radius: 12px;
+
+  width: 80%;
+
+  margin-left: auto;
+
+  margin-right: auto;
+
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+
+}
+
+h1, h2 {
+
+  margin-bottom: 15px;
+
+}
+
+p {
+
+  margin-bottom: 20px;
+
+}
+
+.btn {
+
+  padding: 10px 20px;
+
+  background: #0077ff;
+
+  color: #fff;
+
+  border: none;
+
+  border-radius: 6px;
+
+  cursor: pointer;
+
+  transition: 0.3s;
+
+}
+
+.btn:hover {
+
+  background: #005fcc;
+
+}
+
+.about img {
+
+  width: 150px;
+
+  height: 150px;
+
+  border-radius: 50%;
+
+  margin: 15px 0;
+
+  object-fit: cover;
+
+  border: 3px solid #0077ff;
+
+}
+
+.project-list {
+
+  display: flex;
+
+  justify-content: center;
+
+  gap: 20px;
+
+  flex-wrap: wrap;
+
+}
+
+.project-box {
+
+  flex: 1;
+
+  min-width: 200px;
+
+  background: #e3f2fd;
+
+  padding: 20px;
+
+  border-radius: 10px;
+
+  font-weight: bold;
+
+  box-shadow: 0 3px 6px rgba(0,0,0,0.1);
+
+}
+
+.contact .input-box {
+
+  margin-bottom: 15px;
+
+  text-align: left;
+
+}
+
+.contact label {
+
+  display: block;
+
+  margin-bottom: 5px;
+
+  font-weight: bold;
+
+}
+
+.contact input {
+
+  width: 100%;
+
+  padding: 10px;
+
+  border: 1px solid #ddd;
+
+  border-radius: 6px;
+
+}
+
+footer {
+
+  background: #333;
+
+  color: #fff;
+
+  padding: 15px 0;
+
+  margin-top: 20px;
+
+}
